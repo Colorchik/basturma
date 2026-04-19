@@ -1,0 +1,146 @@
+.basturma-info {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.basturma-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.basturma-header h1 {
+    color: #8B4513;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.basturma-image img {
+    max-width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.basturma-content section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.basturma-content h2 {
+    color: #8B4513;
+    border-bottom: 2px solid #D2691E;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.preparation-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.step {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #D2691E;
+}
+
+.characteristics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.characteristic {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+}
+
+.serving-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.option {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+    padding-left: 25px;
+}
+
+.benefits-list li:before {
+    content: "✓";
+    color: #D2691E;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.storage-info p {
+    margin: 10px 0;
+    padding: 8px;
+    background: white;
+    border-radius: 5px;
+}
+
+.basturma-nutrition {
+    background: #8B4513;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.nutrition-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.nutrient {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+    .basturma-info {
+        padding: 10px;
+    }
+    
+    .basturma-header h1 {
+        font-size: 2em;
+    }
+    
+    .preparation-steps,
+    .characteristics-grid,
+    .serving-options {
+        grid-template-columns: 1fr;
+    }
+}

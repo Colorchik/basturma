@@ -1,0 +1,86 @@
+nav {
+  background-color: #2c3e50;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+button {
+  background-color: #2c3e50;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+  color: #ecf0f1;
+}
+
+nav h1 {
+  color: #ecf0f1;
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+nav div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+nav a {
+  color: #bdc3c7;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  text-align: center;
+  width: 200px;
+}
+
+nav a:hover {
+  color: #ecf0f1;
+  background-color: #34495e;
+  transform: translateY(-2px);
+}
+
+nav a.active {
+  color: #3498db;
+  background-color: #34495e;
+  font-weight: bold;
+}
+
+
+@media (min-width: 768px) {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav div {
+    flex-direction: row;
+    margin-top: 0;
+    gap: 1rem;
+  }
+  
+  nav h1 {
+    text-align: left;
+  }
+  
+  nav a {
+    width: auto;
+  }
+}
+
+/* Дополнительные стили для улучшения внешнего вида */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav br {
+  display: none;
+}
